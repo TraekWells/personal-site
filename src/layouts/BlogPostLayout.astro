@@ -5,7 +5,6 @@ import BaseLayout from "./BaseLayout.astro";
 import { ArrowLeft } from "@lucide/astro";
 import TableOfContents from "../components/TableOfContents.astro";
 import PostHeader from "../components/PostHeader.astro";
-import { formatDate } from "../helpers/helpers";
 import ReadNext from "../components/ReadNext.astro";
 
 type Props = CollectionEntry<"blog" | "journal">["data"] & {
@@ -15,9 +14,17 @@ type Props = CollectionEntry<"blog" | "journal">["data"] & {
   nextPost?: CollectionEntry<"blog" | "journal">;
 };
 
-const { id, title, summary, tags, createdAt, headings, readingTime, nextPost } =
-  Astro.props;
-const date = formatDate(createdAt);
+const {
+  id,
+  title,
+  summary,
+  tags,
+  createdAt,
+  updatedAt,
+  headings,
+  readingTime,
+  nextPost,
+} = Astro.props;
 const tag = tags && tags[0];
 ---
 
@@ -41,7 +48,8 @@ const tag = tags && tags[0];
             header={title}
             intro={summary}
             readingTime={readingTime && readingTime}
-            date={date}
+            createdAt={createdAt}
+            updatedAt={updatedAt}
             tag={tag}
           />
           <div class="prose flow">

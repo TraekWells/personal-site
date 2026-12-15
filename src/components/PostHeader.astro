@@ -1,15 +1,18 @@
 ---
 import Pill from "./Pill.astro";
+import { formatDate } from "../helpers/helpers";
 
 type Props = {
   header: string;
-  date: string;
+  createdAt: Date;
+  updatedAt?: Date | null;
   intro: string;
   readingTime?: string;
   tag?: string;
 };
 
-const { header, date, intro, readingTime, tag } = Astro.props;
+const { header, createdAt, updatedAt, intro, readingTime, tag } = Astro.props;
+const displayDate = updatedAt ?? createdAt;
 ---
 
 <header class="post-header">
@@ -17,7 +20,12 @@ const { header, date, intro, readingTime, tag } = Astro.props;
     {tag && <Pill>{tag}</Pill>}
 
     <div class="post-header__meta">
-      <span>{date}</span>
+      <span>
+        {updatedAt && "Updated "}
+        <time datetime={displayDate.toISOString()}>
+          {formatDate(displayDate)}
+        </time>
+      </span>
       {readingTime && <span>&nbsp;• {readingTime}</span>}
     </div>
   </div>

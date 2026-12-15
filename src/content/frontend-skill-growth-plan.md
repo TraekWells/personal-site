@@ -3,7 +3,7 @@ draft: false
 tags: []
 title: "Front-End Skill Growth Plan"
 summary: "How I plan to keep growing as a front-end dev in 2026: React and TypeScript depth, design systems, animation, AI integration, and performance."
-createdAt: 2026-10-23T12:00:00.000Z
+createdAt: 2026-10-23
 ---
 
 ## Phase 1: Modern React, TypeScript & Animation
