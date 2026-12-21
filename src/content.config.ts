@@ -7,7 +7,7 @@ import { z } from "astro/zod";
 const blog = defineCollection({
   loader: glob({
     base: "./src/content/blog",
-    pattern: "**/*.(md|mdx)",
+    pattern: "**/*.mdx",
   }),
   schema: z.object({
     draft: z.boolean(),
@@ -22,7 +22,7 @@ const blog = defineCollection({
 const books = defineCollection({
   loader: glob({
     base: "./src/content/books",
-    pattern: "**/*.(md|mdx)",
+    pattern: "**/*.mdx",
   }),
   schema: z.object({
     title: z.string(),
@@ -38,7 +38,7 @@ const books = defineCollection({
 const journal = defineCollection({
   loader: glob({
     base: "./src/content/journal",
-    pattern: "**/*.(md|mdx)",
+    pattern: "**/*.mdx",
   }),
   schema: z.object({
     draft: z.boolean(),
@@ -53,7 +53,7 @@ const journal = defineCollection({
 const projects = defineCollection({
   loader: glob({
     base: "./src/content/projects",
-    pattern: "**/*.(md|mdx)",
+    pattern: "**/*.mdx",
   }),
   schema: z.object({
     draft: z.boolean(),
@@ -71,7 +71,7 @@ const projects = defineCollection({
 const todayILearned = defineCollection({
   loader: glob({
     base: "./src/content/today-i-learned",
-    pattern: "**/*.(md|mdx)",
+    pattern: "**/*.mdx",
   }),
   schema: z.object({
     title: z.string(),
