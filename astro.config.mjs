@@ -22,8 +22,9 @@ export default defineConfig({
     },
     {
       provider: fontProviders.fontsource(),
-      name: "JetBrains Mono",
+      name: "Geist Mono",
       cssVariable: "--font-family-mono",
+      weights: ["100 900"],
     },
   ],
 

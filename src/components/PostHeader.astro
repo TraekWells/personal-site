@@ -44,15 +44,22 @@ const displayDate = updatedAt ?? createdAt;
     padding-block-end: var(--space-md);
   }
   .post-header__details {
-    display: flex;
-    align-items: center;
-    gap: var(--space-2xs);
+    @media (width >= 500px) {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2xs);
+    }
   }
   .post-header__meta {
     display: flex;
     align-items: center;
     font-size: var(--font-size-sm);
     color: hsl(var(--color-text-light));
+    margin-block-start: var(--space-xs);
+
+    @media (width >= 500px) {
+      margin-block-start: unset;
+    }
   }
   .post-header__title {
     display: flex;

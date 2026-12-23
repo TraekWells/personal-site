@@ -1,5 +1,5 @@
 ---
-import { MenuIcon, Sun, MoveRightIcon } from "@lucide/astro";
+import { MenuIcon, MoveRightIcon } from "@lucide/astro";
 
 const navItems = [
   {
@@ -34,22 +34,20 @@ const navItems = [
       </div>
     </a>
     <ul class="navbar__list" data-state="closed">
-      {
-        navItems.map((item) => {
-          return (
-            <li>
-              <a class="navbar__link" href={item.url}>
-                {item.label}
-                <MoveRightIcon class="navbar__link-icon" size={16} />
-              </a>
-            </li>
-          );
-        })
-      }
+      {navItems.map((item) => {
+        return (
+          <li>
+            <a class="navbar__link" href={item.url}>
+              {item.label}
+              <MoveRightIcon class="navbar__link-icon" size={16} />
+            </a>
+          </li>
+        );
+      })}
     </ul>
-    <button data-mobile-toggle
-      ><MenuIcon size={16} /> <span data-mobile-label>Menu</span></button
-    >
+    <button data-mobile-toggle>
+      <MenuIcon size={16} /> <span data-mobile-label>Menu</span>
+    </button>
   </div>
 </nav>
 
