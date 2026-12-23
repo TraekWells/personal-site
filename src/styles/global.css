@@ -144,7 +144,7 @@
     --font-size-base: clamp(1.0625rem, 1.0408rem + 0.1087vw, 1.125rem);
     --font-size-md: clamp(1.275rem, 1.2293rem + 0.2283vw, 1.4063rem);
     --font-size-lg: clamp(1.53rem, 1.4508rem + 0.3962vw, 1.7578rem);
-    --font-size-xl: clamp(1.836rem, 1.7103rem + 0.6283vw, 2.1973rem);
+    --font-size-xl: clamp(1.836rem, 1.7103rem + 0.6283vw, 2rem);
     --font-size-2xl: clamp(2.2032rem, 2.0142rem + 0.945vw, 2.7466rem);
     --font-size-3xl: clamp(2.6438rem, 2.3693rem + 1.3728vw, 3.4332rem);
     --font-size-4xl: clamp(3.1726rem, 2.7834rem + 1.946vw, 4.2915rem);
@@ -214,7 +214,7 @@
     scroll-behavior: smooth;
   }
   body {
-    background-color: hsla(var(--color-secondary-lightest), 0.5);
+    background-color: hsla(var(--color-secondary-lightest), 0.3);
     font-family:
       var(--font-family-figtree),
       system-ui,
@@ -300,6 +300,7 @@
   .lead {
     max-width: var(--max-width-prose);
     font-size: var(--font-size-md);
+    margin-block-end: var(--space-md);
   }
 }
 
@@ -338,6 +339,7 @@
       font-weight: var(--heading-3-font-weight);
       letter-spacing: var(--heading-3-letter-spacing);
       color: hsl(var(--color-primary-darker));
+      margin-block-start: var(--space-lg);
       scroll-margin-top: 5rem;
 
       &:not(:first-of-type) {
@@ -372,7 +374,7 @@
 
     ul,
     ol {
-      padding-inline-start: var(--space-lg);
+      padding-inline-start: var(--space-md);
       font-size: inherit;
       font-size: var(--font-size-base);
     }

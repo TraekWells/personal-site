@@ -21,23 +21,21 @@ const tocLinks = headers
 <aside class="table-of-contents">
   <h3>{title}</h3>
   <ul class="table-of-contents__list">
-    {
-      tocLinks.map((link) => {
-        return (
-          <li class="table-of-contents__item">
-            <a class="table-of-contents__link" href={link.url}>
-              {link.text}
-            </a>
-          </li>
-        );
-      })
-    }
+    {tocLinks.map((link) => {
+      return (
+        <li class="table-of-contents__item">
+          <a class="table-of-contents__link" href={link.url}>
+            {link.text}
+          </a>
+        </li>
+      );
+    })}
   </ul>
 </aside>
 
 <style>
   .table-of-contents {
-    background-color: hsl(var(--color-base-lightest));
+    background-color: hsla(var(--color-primary-lightest), 0.4);
     border: var(--thin-border);
     border-radius: var(--border-radius-md);
     padding: var(--space-xs);
@@ -69,7 +67,7 @@ const tocLinks = headers
     padding-block: var(--space-3xs);
 
     &:hover {
-      border-left-color: hsl(var(--color-primary-light));
+      border-left-color: hsl(var(--color-primary));
     }
   }
 </style>
